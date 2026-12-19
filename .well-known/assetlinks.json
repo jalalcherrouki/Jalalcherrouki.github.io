@@ -1,0 +1,11 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jalalcherrouki.trackgene",
+      "sha256_cert_fingerprints":
+        ["D9:DC:2D:45:B6:B3:BC:6B:86:D7:11:54:5A:E8:96:9D:36:13:91:0D:07:1E:F6:74:29:C4:B8:8D:3B:93:FF:05"]
+    }
+  }
+]
